@@ -1,0 +1,76 @@
+# ---------------------------
+# PYTHON CACHE & TEMP FILES
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.tmp
+*.log
+
+# ---------------------------
+# JUPYTER NOTEBOOK CHECKPOINTS
+# ---------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---------------------------
+# ENVIRONMENTS
+# ---------------------------
+env/
+venv/
+ENV/
+.venv/
+
+# ---------------------------
+# DATASETS (LARGE CSV, JSON)
+# ---------------------------
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.xls
+data/
+dataset/
+datasets/
+pheme/
+weibo/
+kaggle-fnc/
+checkpoints/
+
+# ---------------------------
+# MODEL WEIGHTS (TORCH / TF)
+# ---------------------------
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.ckpt
+*.checkpoint
+
+# ---------------------------
+# EMBEDDINGS (WORD2VEC / GLOVE)
+# ---------------------------
+*.bin
+*.vec
+*.zip
+glove.6B.100d.txt
+glove/
+embeddings/
+
+# ---------------------------
+# GUI / TEMP FILES
+# ---------------------------
+gui/__pycache__/
+gui/temp/
+temp.ipynb
+
+# ---------------------------
+# OS / EDITOR FILES
+# ---------------------------
+.DS_Store
+Thumbs.db
+.cache/
+*.swp
