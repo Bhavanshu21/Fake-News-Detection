@@ -1,1 +1,1 @@
-"# Fake News Detection – Satvik Chhetri"
+"# Fake News Detection – Bhavanshu Sharma"
